@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comando Brasileiro - Inscrições</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background: #121212; 
+      color: #fff; 
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      padding: 50px; 
+    }
+    h1 { color: #00bfff; }
+    form { 
+      display: flex; 
+      flex-direction: column; 
+      width: 300px; 
+    }
+    input, textarea { 
+      margin: 10px 0; 
+      padding: 10px; 
+      border-radius: 5px; 
+      border: none; 
+      font-size: 16px; 
+    }
+    button { 
+      background: #00bfff; 
+      color: #fff; 
+      border: none; 
+      padding: 10px; 
+      border-radius: 5px; 
+      cursor: pointer; 
+      font-size: 16px; 
+    }
+    button:hover { background: #009acd; }
+  </style>
+</head>
+<body>
+
+  <h1>Inscreva-se no Comando Brasileiro</h1>
+  <p>Preencha o formulário abaixo para participar.</p>
+
+  <form action="https://formspree.io/f/SEU_ID" method="POST">
+    <input type="text" name="nome" placeholder="Seu nome" required>
+    <input type="email" name="email" placeholder="Seu email" required>
+    <textarea name="mensagem" placeholder="Sua mensagem" rows="4"></textarea>
+    <button type="submit">Enviar Inscrição</button>
+  </form>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comando Brasileiro - Inscrições</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Inscreva-se no Comando Brasileiro</h1>
+    <p>Preencha o formulário abaixo para participar.</p>
+  </header>
+
+  <main>
+    <form action="https://formspree.io/f/SEU_ID" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu email" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" rows="4"></textarea>
+      <button type="submit">Enviar Inscrição</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Comando Brasileiro</p>
+  </footer>
+
+</body>
+</html>body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+  margin: 0;
+}
+
+header, main, footer {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1 {
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  background: #00bfff;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #009acd;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
